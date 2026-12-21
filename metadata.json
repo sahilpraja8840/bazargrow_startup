@@ -1,0 +1,6 @@
+{
+  "name": "Bazaargrow.com",
+  "description": "Complete digital growth solutions for SMEs, MSMEs, retailers, and local businesses. Grow your business online with Bazaargrow.com.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
